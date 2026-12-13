@@ -1,10 +1,10 @@
-script/sync.sh ran on 2026-10-20
-Sibling directory (../wuffs) git revision is 7f70dda95c77b10c087c0908790837b5e9c15713
+script/sync.sh ran on 2026-12-13
+Sibling directory (../wuffs) git revision is d78e136370711c9a2938f4d044634ede9821bb5c
 Manifest (sha256sum values, filenames, versions):
 994126492f24a3edae9b95efa92820647cedc42ee933ce3ff2a364fa9c62aba3  release/c/README.md
 3b6a0c78f663bb495d1972fbb2a87c717d70fbac5ea8cc1a50cb9afaa4b03f92  release/c/wuffs-v0.2.c
     #define WUFFS_VERSION_STRING "0.2.0+2078.20191219"
 8295f8cc851c6bc8bf6bd1720623372c6983a8c6dbd2875c5aace259d4b3c5d3  release/c/wuffs-v0.3.c
     #define WUFFS_VERSION_STRING "0.3.6+3407.20261020"
-458066457347bd6d9bc3c906aa8292bea4488577727569ddd9436fdd89d5f04d  release/c/wuffs-v0.4.c
-    #define WUFFS_VERSION_STRING "0.4.0-alpha.12+4048.20261020"
+5b2475dcc2488cace29dc9e62d94b509c2176b8a5e0529387c8c4d369784ad6b  release/c/wuffs-v0.4.c
+    #define WUFFS_VERSION_STRING "0.4.0-alpha.13+4116.20261212"
